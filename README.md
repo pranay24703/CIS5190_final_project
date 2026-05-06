@@ -18,17 +18,6 @@ Given a source image at one time of day, the model generates a plausible version
 
 ---
 
-## Sample Results
-
-**Morning → Evening** (Locust Walk)
-
-![Morning to Evening](sample_morning_to_evening.png)
-
-**Morning → Night** (Hill College House area)
-
-![Morning to Night](sample_morning_to_night.png)
-
----
 
 Full UNet fine-tuning on a small dataset causes **catastrophic forgetting**. This project uses **LoRA** (Low-Rank Adaptation) to train only ~800K parameters (~0.1% of the UNet) while keeping the base model's instruction-following capability intact.
 
